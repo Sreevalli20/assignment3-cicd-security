@@ -1,10 +1,10 @@
 const test = require('node:test');
-const assert = require('node:assert');
+const assert = require('node:assert/strict');
 
-test('Pipeline smoke test', () => {
-  assert.strictEqual(2 + 2, 4);
+test('CI/CD pipeline smoke test', () => {
+  assert.equal(2 + 2, 4);
 });
 
-test('Security configuration test', () => {
-  assert.strictEqual(true, true);
+test('secure configuration placeholder test', () => {
+  assert.equal(true, true);
 });
